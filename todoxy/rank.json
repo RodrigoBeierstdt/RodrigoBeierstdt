@@ -11,6 +11,6 @@
   "source": "Jina + OP.GG",
   "updated_at": "2026-12-09T07:03:50.131134+00:00",
   "status": "stale",
-  "error": "LeagueOfGraphs: HTTP Error 403: Forbidden | LeagueOfGraphs PT: HTTP Error 403: Forbidden | OP.GG: rank not found | Jina + LeagueOfGraphs: rank not found | Jina + OP.GG: rank not found",
-  "checked_at": "2026-12-10T10:34:03.001047+00:00"
+  "error": "LeagueOfGraphs: HTTP Error 403: Forbidden | LeagueOfGraphs PT: HTTP Error 403: Forbidden | OP.GG: rank not found | Jina + LeagueOfGraphs: rank not found | Jina + OP.GG: The read operation timed out",
+  "checked_at": "2026-12-11T03:49:26.994438+00:00"
 }
